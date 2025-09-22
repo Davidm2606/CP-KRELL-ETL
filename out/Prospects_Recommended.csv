@@ -1,0 +1,192 @@
+name,last name,email,phone,linkedin,title,company,revenue,employees,industry,global stage,opened_any,clicked_any,replied_any,ip_replied_any,recommended_next_step
+Andres,Castro,a.castro@hotmail.com,311 234 5678,,Regional Director,The Purity Group,$1.2B,1.5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Andres,Castro,acastro@hotmail.com,311 234 5678,linkedin.com/in/andrescastro,Regional Director,The Purity Group,$1.2B,1.5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Adrian,Diaz,adrian.d@gmail.com,327 888 9900,linkedin.com/in/adriandiaz,Sales Associate,ZARA,$10B,150K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Alice,Facey,alice.facey@outlook.com,300 123 4567,,Founder,The Skincare Co,1.5M,15,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Allie,Squartino,allie.s@yahoo.com,307 567 8901,,Chief Executive Officer,Squartino Group,1.8M,18,Beauty,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Alvaro,Sanchez,alvaro.s@hotmail.com,,linkedin.com/in/alvarosanchez,Consultant,Oysho,$1.2B,10K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Ana,Ramirez,ana.r@herbalife.com,332 345 6789,linkedin.com/in/anaramirez,Distributor,Herbalife Nutrition,$5.8B,10K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Ana,Gomez,anagomez@yahoo.com,302 345 6789,linkedin.com/in/anagomez,Independent Rep,Avon,$3.5B,5K,MLM,APPROACHING,True,False,False,False,Follow-up NC
+Ana,Lopez,anal@hotmail.com,302 333 4455,linkedin.com/in/analopez,Merchandising Manager,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Ana,Lopez,analopez@hotmail.com,303 456 7890,linkedin.com/in/analopez,Nutritionist,Pure Health Inc.,$5M,20,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Ana,Lopez,analopez@yahoo.com,342 333 4455,,Merchandising Manager,BERSHKA,$2.2B,20K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Ana,Ramirez,anar@zara.com,319 000 1122,,Fashion Consultant,Zara Group,$10B,150K,Fashion,CLIENT,True,True,False,False,Mover a Impact Player
+Ana,Torres,anat@hotmail.com,323 456 7890,,HR Manager,Pure Health,$5M,20,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Andres,Castro,andres.c@yahoo.com,,linkedin.com/in/andrescastro,Regional Director,The Purity Group,$1.2B,1.5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Angela,Ortiz,angela.o@pullandbear.com,,linkedin.com/in/angelaortiz,Fashion Buyer,Massimo Dutti,$1.8B,18K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+Antonio,Sanchez,antonio.s@yahoo.com,319 012 3456,,Distributor,Herbalife Nutrition,$5.8B,10K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Andrea,Ricci,aricci@riccibeauty.com,302 445 6677,,Founder,Ricci Beauty,2M,20,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Alex,Smith,asmith@google.com,300 123 4567,,CEO,Wellness Corp,$50M,200,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Alex,Smith,asmith@wellnesscorp.com,300 123 4567,linkedin.com/in/alexsmith,CEO,Wellness Corp,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Ava,Goddevrind,ava.goddevrind@yahoo.com,310 987 6543,,Chief Operating Officer,Goddevrind Beauty,2.5M,25,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Ayoub,Zahraoui,ayoub.z@yahoo.com,310 223 4455,linkedin.com/in/ayoub-zahraoui,Director,Zahraoui Fragrance,1M,10,Fragrance,COLD,False,False,False,False,Mantener en NC / A/B test
+Bobbi,Brown,bbrown@gmail.com,,linkedin.com/in/bobbi-brown,Founder & Chief Creative Officer,Jones Road Beauty,20M,200,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Carlos,Sanchez,c.sanchez@outlook.com,307 890 1234,,Physical Therapist,Rehab & Co,$1M,10,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Carmen,Sanchez,c.sanchez@zara.com,335 666 7788,linkedin.com/in/carmensanchez,Regional Director,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Carla,Martinez,carla.m@doterra.com,312 345 6789,linkedin.com/in/carlamartinez,Executive Leader,dōTERRA,$1.5B,2.5K,MLM,CLIENT,False,True,False,False,Mantener en NC / A/B test
+Carla,Perez,carla.p@yahoo.com,329 000 1122,,Analyst,Stradivarius,$1.5B,15K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Carla,Rodriguez,carlar@gmail.com,313 456 7890,,Physical Therapist,Rehab & Co,$1M,10,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Carla,Rodriguez,carlar@hotmail.com,313 456 7890,linkedin.com/in/carlarodriguez,Physical Therapist,Rehab & Co.,$1M,10,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Carlos,Rodriguez,carlosc@zara.com,336 777 8899,,Store Manager,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Carlos,Perez,carlosp@outlook.com,323 456 7890,linkedin.com/in/carlosperez,Distributor,Herbalife,$5.8B,10K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Carlos,Rodriguez,carlosr@yahoo.com,303 444 5566,,Regional Director,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Carmen,Fernandez,carmenf@outlook.com,318 901 2345,,Marketing Manager,Wellness Solutions,$25M,100,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Carmen,Fernandez,carmenf@wellnesssolutions.com,318 901 2345,linkedin.com/in/carmenfernandez,Marketing Manager,Wellness Solutions,$25M,100,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Carmen,Sanchez,carmens@apple.com,317 890 1234,,Diamond Leader,Mary Kay,$3.6B,10K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Carmen,Sanchez,carmens@marykay.com,317 890 1234,,Diamond Leader,Mary Kay,$3.6B,10K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Chad,Holzer,cholzer@gmail.com,306 456 7890,linkedin.com/in/chad-holzer,Chief Operating Officer,Holzer Cosmetics,8M,80,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Christen,Mandrack,christen.m@gmail.com,317 678 9012,linkedin.com/in/christen-mandrack,Founder,Mandrack Cosmetics,2.2M,22,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Christian,Dior,christian.dior@dior.com,312 445 6677,,Founder,Dior Cosmetics,15B,50K,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Cindy,McClain,cindy.mcclain@gmail.com,305 234 5678,,VP of HR,McClain Beauty,1.5M,15,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Clara,Ortiz,clara.o@hotmail.com,315 666 7788,,Fashion Designer,Massimo Dutti,$1.8B,18K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Coco,Chanel,coco.chanel@chanel.com,315 778 9900,linkedin.com/in/coco-chanel,Founder,CHANEL,12B,30K,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Cristina,Diaz,cristina.d@gmail.com,327 890 1234,,Sales Director,MyFitLife,$15M,60,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Cristina,Diaz,cristinad@yahoo.com,,linkedin.com/in/cristinadiaz,Sales Director,MyFitLife,$15M,60,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Daniel,Evertz,d.evertz@evertzinc.com,315 345 6789,,Chief Executive Officer,"Evertz, Inc",12M,120,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+David,Torres,d.torres@wellnesscorp.com,304 567 8901,linkedin.com/in/davidtorres,Operations Manager,Wellness Corp,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Daniel,Diaz,danield@gmail.com,340 111 2233,,Senior Analyst,OYSHO,$1.2B,10K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Daniel,Ruiz,danielr@marykay.com,321 234 5678,,Sales Director,Mary Kay Inc.,$3.6B,10K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+David,Garcia,david.garcia@gmail.com,305 678 9012,linkedin.com/in/davidgarcia,Regional Manager,DoTERRA,$1.5B,2.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+David,Sanchez,davids@hotmail.com,341 222 3344,,Operations Manager,STRADIVARIUS,$1.5B,15K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+David,Garcia,dgarcia@outlook.com,305 678 9012,linkedin.com/in/davidgarcia,Regional Manager,DoTERRA,$1.5B,2.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Diego,Castro,diegocastro@gmail.com,310 111 2233,,Junior Analyst,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+David,Irwin,dirwin@irwinbeauty.com,314 123 4567,linkedin.com/in/david-irwin,Chief Operating Officer,Irwin Beauty,7M,75,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+David,Lee,dlee@yahoo.com,318 001 2233,linkedin.com/in/david-lee,Manager HR,Lee Inc.,1.8M,18,Beauty,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+David,Sanchez,dsanchez@hotmaill.com,305 666 7788,linkedin.com/in/davidsanchez,HR Business Partner,PULL AND BEAR,$2.5B,25K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+David,Torres,dtorres@wellnesscorp.com,304 567 8901,linkedin.com/in/davidtorres,Operations Manager,Wellness Corp.,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Elena,Garcia,e.garcia@stradivarius.com,330 111 2233,linkedin.com/in/elenagarcia,Head of HR,Stradivarius,$1.5B,15K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Elena,Ruiz,elena.r@herbalife.com,,linkedin.com/in/elenaruiz,Sales Director,Herbalife Nutrition,$5.8B,10K,MLM,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Elena,Ruiz,elena.r@yahoo.com,308 901 2345,linkedin.com/in/elenaruiz,Lead Trainer,The Fit Center,$3M,25,Wellness,DO NOT CONTACT,True,False,False,False,Follow-up NC
+Elena,Ruiz,elenar@hotmail.com,343 444 5566,,Social Media Manager,PULL&BEAR,$2.5B,25K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Emily,Ratajkowski,emily.ratajkowski@gmail.com,304 667 8899,,Founder & Chief Executive Officer,Inamorata,25M,250,Beauty,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Elena,Prandini,eprandini@gmail.com,301 334 5566,linkedin.com/in/elena-prandini,Manager HR,Prandini & Co,1.5M,15,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Elena,Ruiz,eruiz@zara.com,308 999 0011,,Social Media Strategist,Inditex Group,$30B,200K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Elizabeth,Shuman,eshuman@hotmail.com,313 901 2345,,Director of HR Operations,Shuman & Co.,2.5M,25,Beauty,COLD,True,False,False,False,Follow-up NC
+Estee,Lauder,estee.lauder@elc.com,314 667 8899,linkedin.com/in/estee-lauder,Founder,The Estée Lauder Companies Inc.,20B,60K,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Eva,Alonso,eva.a@gmail.com,313 444 5566,linkedin.com/in/evaalonso,Brand Manager,Pull and Bear S.L.,$2.5B,25K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Eva,Alexandridis,eva.alexandridis@outlook.com,301 567 8901,linkedin.com/in/eva-alexandridis,Director of Operations,Scent & Co.,2M,20,Fragrance,COLD,False,False,False,False,Mantener en NC / A/B test
+Eva,Lopez,eva.l@amway.com,,linkedin.com/in/evalopez,Regional Manager,Amway,$8.4B,20K,MLM,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Eva,Lopez,eva.l@linkedin.com,331 234 5678,,Regional Manager,Amway Global,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Eva,SooHoo,eva.soohoo@111skin.co.uk,,linkedin.com/in/eva-soohoo,Global Head of Aesthetics,111 SKIN LTD,10M,150,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Eva,Diaz,evad@wellnesscorp.com,315 678 9012,,Sales Director,Wellness Solutions,$25M,100,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Eva,Diaz,evad@yahoo.com,315 678 9012,,Sales Director,Wellness Solutions,$25M,100,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Francisco,Garcia,fgarcia@apple.com,316 789 0123,,HR Manager,The Mindful Co,$10M,50,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Francisco,Garcia,fgarcia@gmail.com,316 789 0123,,HR Manager,The Mindful Co,$10M,50,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Francisco,Perez,fperez@hotmail.com,318 999 0011,,Logistics Manager,Oysho,$1.2B,10K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Giorgio,Armani,giorgio.armani@giorgio.com,316 889 0011,,Founder,Giorgio Armani Beauty,8B,25K,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Giulio,Bergamaschi,giulio.b@gmail.com,309 901 2345,linkedin.com/in/giulio-b,Global Training Manager,Bergamaschi Perfumes,2.5M,25,Fragrance,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Gloria,Torres,gloria.t@gmail.com,320 123 4567,linkedin.com/in/gloriatorres,Marketing Specialist,DoTERRA,$1.5B,2.5K,MLM,COLD,False,False,False,False,Mantener en NC / A/B test
+Heather,Daiello,h.daiello@hotmail.com,,linkedin.com/in/heather-daiello,Global Retail Manager,Daiello & Sons,3M,35,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Irene,Gomez,ireneg@outlook.com,,linkedin.com/in/irenegomez,Independent Rep,Avon,$3.5B,5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Isabel,Perez,isabelperez@gmail.com,,linkedin.com/in/isabelperez,Head of Sustainability,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Juan,Garcia,j.garcia@hotmail.com,309 000 1122,linkedin.com/in/juangarcia,PR Specialist,ZARA HOME,$800M,8K,Fashion,APPROACHING,True,True,True,False,Handoff a Ventas
+Jose,Perez,j.perez@yahoo.com,302 345 6789,linkedin.com/in/joseperez,Founder,The Mindful Co,$10M,50,Wellness,APPROACHING,False,True,False,False,Mantener en NC / A/B test
+Jose,Rodriguez,j.rodriguez@google.com,301 234 5678,,Team Leader,Amway,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Javier,Torres,javier.t@yahoo.com,307 890 1234,linkedin.com/in/javiertorres,Senior Distributor,Young Living,$2B,3K,MLM,BAD DATA,False,True,False,False,Mantener en NC / A/B test
+Javier,Diaz,javierd@gmail.com,307 888 9900,linkedin.com/in/javierdiaz,Operations Manager,OYSHO,$1.2B,10K,Fashion,APPROACHING,True,True,False,False,Mover a Impact Player
+Jeff,Bezos,jeff.b@amazon.com,309 112 3344,linkedin.com/in/jeff-bezos,Chief Executive Officer,Amazon Beauty,1.3B,1.5M,Retail,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Jessica,Alba,jessica.alba@honest.com,,linkedin.com/in/jessica-alba,Founder & Chief Creative Officer,The Honest Company,400M,400,Beauty,CLIENT,False,True,False,False,Mantener en NC / A/B test
+Jose,Fernandez,jfernandez@outlook.com,330 123 4567,linkedin.com/in/josefernandez,Regional Manager,The Purity Group,$1.2B,1.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Juan,Garcia,jgarcia@wellnesscorp.com,309 012 3456,,HR Manager,Wellness Corp,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Jorge,Martinez,jmartinez@hotmail.com,317 890 1234,linkedin.com/in/jorgemartinez,CEO,MyFitLife,$15M,60,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Jorge,Gimenez,jorge.g@outlook.com,312 333 4455,,Senior Designer,Bershka S.A.,$2.2B,20K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Jorge,Jimenez,jorge.j@outlook.com,315 678 9012,,Wellness Advocate,YoungLiving,$2B,3K,MLM,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Jorge,Jimenez,jorge.jimenez@youngliving.com,315 678 9012,linkedin.com/in/jorgejimenez,Wellness Advocate,Young Living,$2B,3K,MLM,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Jorge,Martinez,jorge.m@myfitlife.com,317 890 1234,linkedin.com/in/jorgemartinez,CEO,MyFitLife,$15M,60,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Jorge,Martinez,jorgem@gmail.com,344 555 6677,,Product Specialist,ZARA,$10B,150K,Fashion,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Jose,Gimenez,josegimenez@gmail.com,324 555 6677,linkedin.com/in/josegimenez,Product Manager,ZARA S.A.,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Jose,Perez,josep@yahoo.com,333 444 5566,linkedin.com/in/joseperez,Logistics Coordinator,PULL AND BEAR,$2.5B,25K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Jose,Perez,jperez@yahoo.com,302 345 6789,,Founder,The Mindful Co,$10M,50,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Jose,Rodriguez,jrodriguez@gmail.com,301 234 5678,,Team Leader,Amway Global,$8.4B,20K,MLM,APPROACHING,False,True,False,False,Mantener en NC / A/B test
+Juan,Rodriguez,jrodriguez@purehealth.com,324 567 8901,,Founder,The Mindful Co,$10M,50,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Juan,Sanchez,jsanchez@stradivarius.com,320 111 2233,linkedin.com/in/juansanchez,E-commerce Specialist,Inditex,$30B,200K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+John,Smith,jsmith@hotmail.com,303 556 7788,linkedin.com/in/john-smith,Director of Operations,Smith Fragrance,5M,50,Fragrance,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Karima,McDaniel,karima.mcd@gmail.com,303 890 1234,linkedin.com/in/karima-mcdaniel,Founder,McDaniel Fragrance,4M,40,Fragrance,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Kate,Dubin,kdubin@hotmail.com,305 345 6789,linkedin.com/in/kate-dubin,Executive VP,DUBIN & CO,10M,100,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Kim,Kardashian,kimk@kkkw.com,308 001 2233,linkedin.com/in/kim-kardashian,Founder,KKW Beauty,1B,1000,Beauty,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Kevin,Joy,kjoy@yahoo.com,312 789 0123,linkedin.com/in/kevin-joy,President & General Manager,Joy Cosmetics,3M,30,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Kylie,Jenner,kylie.jenner@kyliecosmetics.com,306 889 0011,linkedin.com/in/kylie-jenner,Founder,Kylie Cosmetics,900M,900,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Laura,Broggi,laura.b@yahoo.com,,linkedin.com/in/laura-broggi,Chief of Staff,Broggi Cosmetics,4M,40,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Laura,Gomez,laura.g@bershka.com,326 777 8899,,Social Media Manager,BERSHKA,$2.2B,20K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+Laura,Martinez,laura.m@gmail.com,304 555 6677,linkedin.com/in/lauramartinez,Store Manager,ZARA,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Laura,Martinez,laura.m@yahoo.com,322 345 6789,,Team Leader,Amway,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Laura,Perez,laura.p@outlook.com,304 567 8901,linkedin.com/in/lauraperez,Founder,The Purity Group,$1.2B,1.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Laura,Diaz,laurad@gmail.com,306 789 0123,linkedin.com/in/lauradiaz,Sales Director,The Yoga Studio,$2M,15,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Laura,Martinez,lauramartinez@hotmail.com,333 456 7890,,Team Leader,Amway Global,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Lucia,Fernandez,lfernandez@hotmail.com,323 444 5566,,HR Assistant,OYSHO S.L.,$1.2B,10K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+Lucia,Sanchez,lucia.s@gmail.com,324 567 8901,linkedin.com/in/luciasanchez,Consultant,The Purity Group,$1.2B,1.5K,MLM,COLD,False,False,False,False,Mantener en NC / A/B test
+Lucia,Perez,luciap@hotmail.com,332 333 4455,linkedin.com/in/luciaperez,Junior Designer,ZARA,$10B,150K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Luis,Garcia,luisg@gmail.com,312 345 6789,,Store Manager,The Yoga Studio,$2M,15,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Luis,Garcia,luisg@wellnesscorp.com,312 345 6789,,Store Manager,Wellness Corp,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Luis,Perez,luisp@yahoo.com,301 222 3344,,Head of Marketing,ZARA S.A.,$10B,150K,Fashion,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Monica,Diaz,m.diaz@apple.com,316 789 0123,,Sales Manager,Amway,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Maria,Garcia,m.garcia@gmail.com,300 111 2233,linkedin.com/in/mariagarcia,Fashion Buyer,ZARA,$10B,150K,Fashion,CLIENT,True,False,False,False,Follow-up NC
+Maria,Garcia,m.garcia@wellnesscorp.com,301 234 5678,,Head of Marketing,Wellness Corp,$50M,200,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Marc,Jacobs,marcjacobs@gmail.com,311 334 5566,linkedin.com/in/marc-jacobs,Director of Operations,Marc Jacobs Beauty,50M,500,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Maria,Lopez,maria.lopez@herbalife.com,300 123 4567,linkedin.com/in/marialopez,Distributor,Herbalife Nutrition,$5.8B,10K,MLM,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Maria,Garcia,mariag@google.com,329 012 3456,,Independent Rep,Avon,$3.5B,5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Maria,Garcia,mariag@purehealth.com,311 234 5678,,Head of Marketing,Pure Health,$5M,20,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Marina,Fernandez,marinaf@yahoo.com,339 000 1122,,HR Director,ZARA,$10B,150K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Martin,Ekechukwu,martin.eke@yahoo.com,304 012 3456,linkedin.com/in/martin-ekechukwu,Chief Financial Officer,Ekechukwu Skincare,5M,55,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Michael,Edelmann,michael.e@gmail.com,320 234 5678,,Chief Marketing Officer,Edelmann Cosmetics,5M,50,Beauty,CLIENT,True,False,False,False,Follow-up NC
+Milena,Naydenov,milena.naydenov@yahoo.com,302 678 9012,,Founder,Naydenov Makeup,1M,10,Beauty,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Maria,Lopez,mlopez@herbalife.com,300 123 4567,linkedin.com/in/marialopez,Distributor,Herbalife Nutrition,$5.8B,10K,MLM,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Monica,Diaz,monica.d@outlook.com,316 789 0123,linkedin.com/in/monicadiaz,Sales Manager,Amway,$8.4B,20K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Monica,Sanchez,monica.s@yahoo.com,317 888 9900,linkedin.com/in/monicasanchez,Visual Merchandiser,Stradivarius S.L.,$1.5B,15K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Monica,Perez,monicap@yahoo.com,328 901 2345,linkedin.com/in/monicaperez,Executive Leader,dōTERRA,$1.5B,2.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Miguel,Ramos,mramos@gmail.com,316 777 8899,linkedin.com/in/miguelramos,Retail Director,Zara Home S.A.,$800M,8K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Maria,Rodriguez,mrodriguez@gmail.com,319 112 3344,,Chief Marketing Officer,Rodriguez Cosmetics,3M,30,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Miguel,Sanchez,msanchez@amazon.com,309 012 3456,,Brand Ambassador,Amway Global,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Miguel,Sanchez,msanchez@amway.com,309 012 3456,,Brand Ambassador,Amway Global,$8.4B,20K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Miguel,Sanchez,msanchez@outlook.com,314 567 8901,,Lead Trainer,The Fit Center,$3M,25,Wellness,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Natalia,Ruiz,natalia.r@hotmail.com,337 888 9900,,Fashion Buyer,ZARA,$10B,150K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Natalia,Ruiz,nataliar@hotmail.com,319 012 3456,,Nutritionist,The Yoga Studio,$2M,15,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Natalia,Ruiz,nataliar@yahoo.com,319 012 3456,,Nutritionist,The Yoga Studio,$2M,15,Wellness,COLD,False,False,False,False,Mantener en NC / A/B test
+Paula,Darbeau,p.darbeau@darbeau.net,318 890 1234,linkedin.com/in/paula-darbeau,Chief Marketing Officer,Darbeau Beauty,4.5M,45,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pablo,Gimenez,pablo.g@outlook.com,322 345 6789,,Wellness Coach,Wellness Solutions,$25M,100,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pablo,Gimenez,pablo.gimenez@hotmail.com,322 345 6789,linkedin.com/in/pablogimenez,Wellness Coach,Wellness Solutions,$25M,100,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pablo,Vazquez,pablo.v@yahoo.com,314 555 6677,,HR Coordinator,Massimo Dutti,$1.8B,18K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pat,McGrath,patmcgrath@patmcgrath.com,307 990 1122,linkedin.com/in/pat-mcgrath,Founder,Pat McGrath Labs,100M,1000,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Patricia,Diaz,patricia.d@gmail.com,310 123 4567,linkedin.com/in/patriciadiaz,Independent Consultant,AVON,$3.5B,5K,MLM,COLD,False,False,False,False,Mantener en NC / A/B test
+Patricia,Diaz,patricia.d@outlook.com,335 678 9012,,Independent Consultant,AVON,$3.5B,5K,MLM,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Patricia,Diaz,patriciadi@gmail.com,310 123 4567,,Independent Consultant,AVON,$3.5B,5K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Paula,Moreno,paulam@gmail.com,314 567 8901,linkedin.com/in/paulamoreno,Gold Leader,Mary Kay,$3.6B,10K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Pedro,Diaz,pedrod@gmail.com,331 222 3344,,Communications Manager,ZARA,$10B,150K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pedro,Sanchez,pedros@amway.com,303 456 7890,,Executive Partner,Amway,$8.4B,20K,MLM,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Pedro,Sanchez,pedros@purehealth.com,310 123 4567,linkedin.com/in/pedrosanchez,Founder,Pure Health,$5M,20,Wellness,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Pedro,Sanchez,pedros@yahoo.com,310 123 4567,linkedin.com/in/pedrosanchez,Founder,Mindful Wellness,$10M,50,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Pedro,Sanchez,pedrosanchez@outlook.com,310 123 4567,,Founder,Pure Health Inc.,$5M,20,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Peter,Smith,peter.smith@gmail.com,317 990 1122,linkedin.com/in/peter-smith,Manager HR,Smith Fragrance,5M,50,Fragrance,COLD,False,False,False,False,Mantener en NC / A/B test
+Patricia,Garcia,pgarcia@yahoo.com,321 222 3344,linkedin.com/in/patriciagarcia,Digital Marketing Lead,Bershka Group,$2.2B,20K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+Philippe,Colin,philippe.colin@outlook.com,319 012 3456,,VP of HR,Colin Brands,7M,70,Beauty,COLD,False,False,False,False,Mantener en NC / A/B test
+Pedro,Lopez,plopez@pullandbear.com,322 333 4455,,Head of Communications,Pull&Bear,$2.5B,25K,Fashion,COLD,False,False,False,False,Mantener en NC / A/B test
+Raul,Perez,raulp@yahoo.com,,linkedin.com/in/raulperez,Founder,The Mindful Co,$10M,50,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Raul,Perez,raulperez@purehealth.com,326 789 0123,,Founder,The Mindful Co,$10M,50,Wellness,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Ricardo,Lopez,ricardol@gmail.com,338 999 0011,,Head of Marketing,PULL AND BEAR,$2.5B,25K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Rihanna,Fenty,rihanna.fenty@fentybeauty.com,305 778 9900,linkedin.com/in/rihanna-fenty,Founder,Fenty Beauty,500M,500,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Roberto,Ramos,rramos@hotmail.com,325 666 7788,linkedin.com/in/robertoramos,Visual Merchandiser,ZARA HOME,$800M,8K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Raul,Torres,rtorres@yahoo.com,325 678 9012,,Team Leader,Amway,$8.4B,20K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Ruben,Garcia,rubeng@hotmail.com,318 901 2345,linkedin.com/in/rubengarcia,Senior Consultant,The Purity Group,$1.2B,1.5K,MLM,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Silvia,Mingrino,s.mingrino@hotmail.com,300 112 3344,,Head of HR,Mingrino Beauty,3.2M,32,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Sara,Ruiz,s.ruiz@gmail.com,328 999 0011,,PR Assistant,ZARA,$10B,150K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Sandra,Martinez,sandram@gmail.com,334 555 6677,,Sales Specialist,ZARA HOME,$800M,8K,Fashion,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Sara,Blakely,sara.blakely@spanx.com,310 223 4455,,Founder,Spanx Skincare,200M,500,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Sara,Fernandez,sara.f@yahoo.com,311 222 3344,linkedin.com/in/sarafernandez,Marketing Assistant,BERHSKA,$2.2B,20K,Fashion,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Sara,Diaz,sarad@marykay.com,327 890 1234,,Sales Director,Mary Kay,$3.6B,10K,MLM,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Sara,Gomez,sarag@gmail.com,320 123 4567,linkedin.com/in/saragomez,Physical Therapist,Rehab & Co,$1M,10,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Sofia,Fernandez,sfernandez@gmail.com,306 789 0123,,Diamond Leader,Mary Kay,$3.6B,10K,MLM,COLD,False,False,False,False,Mantener en NC / A/B test
+Sofia,Gomez,sgomez@purehealth.com,305 678 9012,,Wellness Coach,Pure Health,$5M,20,Wellness,CLIENT,False,True,False,False,Mantener en NC / A/B test
+Sofia,Gomez,sgomez@zara.com,306 777 8899,,Creative Designer,Stradivarius,$1.5B,15K,Fashion,APPROACHING,True,False,False,False,Follow-up NC
+Shilpa,Singh,shilpa.s@singhinc.com,308 789 0123,,President & GM,Singh Inc.,6M,60,Beauty,DO NOT CONTACT,False,False,False,False,Mantener en NC / A/B test
+Sarah,Johnson,sjohnson@hotmail.com,,linkedin.com/in/sarah-johnson,Director of HR,JOHNSON BRANDS,4M,40,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Sofia,Gomez,sofia.g@yahoo.com,325 678 9012,,Wellness Coach,Pure Health,$5M,20,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Sofia,Fernandez,sofiaf@amway.com,334 567 8901,linkedin.com/in/sofiafernandez,Diamond Leader,Amway Global,$8.4B,20K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Tom,Ford,tom.ford@tomford.com,313 556 7788,linkedin.com/in/tom-ford,Chief Creative Officer,Tom Ford Beauty,5B,10K,Beauty,CLIENT,False,False,False,False,Mantener en NC / A/B test
+Vanessa,Goddevrind,vgoddevrind@yahoocorp.com,310 987 6543,linkedin.com/in/vanessa-goddevrind,Chief of Staff,Goddevrind Beauty,2.5M,25,Beauty,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Victor,Lopez,victor.l@thefitcenter.com,321 234 5678,,Lead Trainer,The Fit Center,$3M,25,Wellness,APPROACHING,False,False,False,False,Mantener en NC / A/B test
+Victor,Ruiz,victor.r@hotmail.com,326 789 0123,,Distributor,Herbalife,$5.8B,10K,MLM,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Victor,Lopez,victorl@hotmail.com,321 234 5678,,Lead Trainer,The Fit Center,$3M,25,Wellness,BAD DATA,False,False,False,False,Mantener en NC / A/B test
+Yanni,Alexandrides,yannialex@gmail.com,315 456 7890,linkedin.com/in/yanni-alexandrides,Founder,111 Skin,12M,150,Beauty,APPROACHING,False,True,False,False,Mantener en NC / A/B test
+,,m.chen@outlook.com,,,,Unknown company,,,Unknown,UNKNOWN,True,True,True,False,Handoff a Ventas
+,,s.jones@gmail.com,,,,Unknown company,,,Unknown,UNKNOWN,True,True,False,False,Mover a Impact Player
+,,new.contact@mindfulpath.com,,,,Unknown company,,,Unknown,UNKNOWN,False,True,False,False,Mantener en NC / A/B test
